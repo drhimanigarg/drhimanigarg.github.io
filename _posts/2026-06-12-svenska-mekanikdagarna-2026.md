@@ -2,6 +2,8 @@
 layout: post
 title: "Six contributions at the Swedish Mechanics Days 2026"
 location: "Lund University, Sweden"
+image: /assets/img/smd2026-talk.jpg
+image_alt: "Presenting at Swedish Mechanics Days 2026"
 ---
 
 The 29th Swedish Mechanics Days (SMD 2026) took place at Lund University on 10–12 June, and it was a special edition for us — a national mechanics meeting on home ground, and our group contributed with six presentations spanning the full breadth of our research.

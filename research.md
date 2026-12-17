@@ -8,6 +8,15 @@ permalink: /research/
 
 My research sits at the intersection of turbulence physics and thermal energy engineering. The common thread is high-fidelity numerical simulation — Large Eddy Simulation (LES), Direct Numerical Simulation, and VOF multiphase modelling — used to answer questions that experiments alone cannot reach.
 
+<nav class="jump-bar" aria-label="Research themes">
+  <a class="jump-pill" href="#turbulent-heat-transfer-over-rough-and-additively-manufactured-surfaces">Rough surfaces</a>
+  <a class="jump-pill" href="#internal-cooling-of-gas-turbine-blades">Matrix cooling</a>
+  <a class="jump-pill" href="#elastic-turbulence-and-viscoelastic-flows">Elastic turbulence</a>
+  <a class="jump-pill" href="#hydrogen-technologies-and-multiphase-flow">Hydrogen &amp; multiphase</a>
+  <a class="jump-pill" href="#conjugate-heat-transfer-and-combustor-liner-cooling">Combustor CHT</a>
+  <a class="jump-pill" href="#applied-thermal-engineering">Applied thermal</a>
+</nav>
+
 ## Turbulent heat transfer over rough and additively manufactured surfaces
 
 Additive manufacturing (3D printing) makes it possible to build heat-exchanging components with surface textures no conventional machining can produce — but the resulting roughness changes the turbulence, the drag, and the heat transfer in ways that are still poorly understood. Using LES and DNS, we quantify how roughness height, skewness, and topography shape the near-wall flow and the Nusselt number, including conjugate heat transfer effects and medium-to-high Prandtl number fluids. This work is carried out with industrial partners such as Siemens Energy and academic collaborators at Karlsruhe Institute of Technology (Germany), Atlantic Technological University (Ireland) and Osaka Metropolitan University (Japan).
@@ -15,7 +24,7 @@ Additive manufacturing (3D printing) makes it possible to build heat-exchanging 
 ![Overview of turbulent heat transfer over rough surfaces: roughness topography, temperature roughness function, and turbulent flow structure](/assets/img/roughness-overview.jpg)
 *How roughness shapes turbulent heat transfer: surface topography, the temperature roughness function, and the near-wall flow structure.*
 
-<video autoplay muted loop playsinline controls src="/assets/img/roughness-temperature-les.mp4"></video>
+<video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-roughness.jpg" src="/assets/img/roughness-temperature-les.mp4"></video>
 *Instantaneous temperature field from our Large Eddy Simulation of turbulent flow over a rough surface.*
 
 **Our publications on this topic:**
@@ -42,7 +51,7 @@ Matrix (lattice-structured) cooling channels are a promising alternative to conv
 ![Heat transfer coefficient and pressure ratio along a matrix cooling channel: LES with four subgrid models compared with the experiments of Bunker at Re = 24100](/assets/img/matrix-htc-validation.jpg)
 *Quantitative validation: heat transfer coefficient and pressure ratio along the matrix channel from our LES with four subgrid-scale models, compared with the experiments of Bunker (Re = 24 100).*
 
-<video autoplay muted loop playsinline controls src="/assets/img/matrix-lambda2-les.mp4"></video>
+<video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-matrix.jpg" src="/assets/img/matrix-lambda2-les.mp4"></video>
 *λ₂ vortical structures inside the matrix sub-channels, from our Large Eddy Simulations.*
 
 The work has now also entered the laboratory: our experimental campaign has started, with a test rig up and running at Siemens Energy where we will conduct heat transfer measurements on different 3D-printed matrix cooling geometries, tightly coupled with high-fidelity simulations.
@@ -67,7 +76,7 @@ This theme began with my PhD work, where I developed and used an in-house DNS so
 ![Fractal clustering of inertial particles in two-dimensional elastic turbulence, characterized by the correlation dimension](/assets/img/elastic-clustering.jpg)
 *Particles accumulate along filaments: the correlation dimension D₂ reveals maximum fractal clustering at St ≈ 1. Points are particles; color is vorticity.*
 
-<video autoplay muted loop playsinline controls src="/assets/img/elastic-particles-dns.mp4"></video>
+<video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-elastic.jpg" src="/assets/img/elastic-particles-dns.mp4"></video>
 *Inertial particles transported through elastic turbulence, from our in-house DNS solver.*
 
 Particles of different inertia also unmix: species with different Stokes numbers segregate onto different flow structures, which we quantified through a segregation length — a behaviour with direct consequences for particle sorting in microfluidics.
@@ -98,15 +107,15 @@ More recently, my focus has turned to **serpentine micro-channels**, the standar
 
 Water management inside proton exchange membrane (PEM) fuel cells and bubble dynamics in alkaline electrolyzers are two-phase flow problems that decide the efficiency and lifetime of hydrogen energy devices. We perform pore-scale simulations of gas diffusion layers, dynamic contact angle modelling for droplet transport, and channel-scale two-phase studies. This theme is supported by the Hains Foundation project *Hydrogen as a Catalyst for Climate-Neutral Fuels*, and much of the PEM fuel cell work below formed the PhD thesis of my student <a href="https://portal.research.lu.se/en/persons/danan-yang/">Danan Yang</a>, who defended in August 2025.
 
-<video autoplay muted loop playsinline controls src="/assets/img/pemfc-water-generation.mp4"></video>
+<video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-pemfc.jpg" src="/assets/img/pemfc-water-generation.mp4"></video>
 *Why water management matters: water is continuously generated inside an operating fuel cell — too little dries the membrane, too much floods the pores and blocks the reactant gas.*
 
 ![Computational geometry: gas channel and gas diffusion layer assembly, with stochastically reconstructed fibrous GDL microstructures of varying fiber diameter compared with the Freudenberg H2315 material](/assets/img/pemfc-gdl-geometry.jpg)
 *Our computational playground: the gas channel–gas diffusion layer (GC–GDL) assembly, and stochastically reconstructed fibrous GDL microstructures with varying fiber diameter, compared against the real Freudenberg H2315 material.*
 
 <div class="video-pair">
-  <video autoplay muted loop playsinline controls src="/assets/img/pemfc-gdl-sim1.mp4"></video>
-  <video autoplay muted loop playsinline controls src="/assets/img/pemfc-gdl-sim2.mp4"></video>
+  <video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-pemfc-sim1.jpg" src="/assets/img/pemfc-gdl-sim1.mp4"></video>
+  <video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-pemfc-sim2.jpg" src="/assets/img/pemfc-gdl-sim2.mp4"></video>
 </div>
 *Two-phase flow in GC–GDL assemblies: liquid water invading the fibrous gas diffusion layer and emerging into the gas channel, from our VOF simulations.*
 
@@ -130,7 +139,7 @@ Accurate prediction of flame–wall interactions and wall heat losses is critica
 
 In a canonical rearward-facing step premixed propane–air combustor, we compared adiabatic, fixed-temperature, one-dimensional quasi-steady CHT (1D-CHT), and full 3D-CHT wall thermal models against experimental measurements. The results show that wall thermal treatment directly controls flame dynamics and global combustor performance: cooler, thermally coupled walls lower the temperature of recirculated hot products, suppress thermal thickening of the shear layer, enhance Kelvin–Helmholtz roll-up and flame wrinkling, and increase flame surface area by up to 47% and combustion efficiency by 32% compared with the adiabatic baseline. This work is carried out within the <a href="https://adtherm.se/">AdTherM competence centre</a> in collaboration with Siemens Energy AB, and forms part of the PhD project of <a href="https://portal.research.lu.se/en/persons/mattias-ly/">Mattias Ly</a> (co-supervised with Prof. Christer Fureby and Thommie Nilsson).
 
-<video autoplay muted loop playsinline controls src="/assets/img/cht-combustor-les.mp4"></video>
+<video muted loop playsinline controls preload="metadata" data-autoplay poster="/assets/img/poster-cht.jpg" src="/assets/img/cht-combustor-les.mp4"></video>
 *Large Eddy Simulation with full 3D conjugate heat transfer in the rearward-facing step combustor: solid wall temperature distribution coupled with the unsteady premixed flame (CH₂O isosurface).*
 
 **Our publications on this topic:**

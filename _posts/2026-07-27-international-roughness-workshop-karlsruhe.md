@@ -2,6 +2,8 @@
 layout: post
 title: "The First International Roughness Workshop at KIT: can we agree on a benchmark?"
 location: "Karlsruhe, Germany"
+image: /assets/img/roughness-workshop-group.jpg
+image_alt: "Participants of the First International Roughness Workshop at KIT"
 ---
 
 On 26–27 July, I had the pleasure of attending the **First International Roughness Workshop** at the Institute of Fluid Mechanics (ISTM), Karlsruhe Institute of Technology, organized by Bettina Frohnapfel and Alexander Stroh. It was an excellent opportunity to sit in one room with colleagues from all around the world who are working on the same problem: **surface roughness in wall-bounded turbulence**.

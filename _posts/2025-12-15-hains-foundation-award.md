@@ -2,6 +2,8 @@
 layout: post
 title: "Hains Foundation award for hydrogen research — one of my proudest moments"
 location: "Grand Hotel, Lund"
+image: /assets/img/hains2025-lecture.jpg
+image_alt: "Presenting at the Hains Foundation award ceremony"
 ---
 
 I am deeply honoured to be this year's LTH scholarship recipient of the Jan Hain Foundation for Scientific and Technical Research in the Environment and Climate — one of the biggest recognitions of my career so far. The award of 1.75 MSEK supports my project *Hydrogen for Climate-Neutral Fuels: A Strategic Initiative for Sweden's Energy Transition*, in which we use pore-scale and channel-scale simulations to improve water and gas management in hydrogen energy devices such as electrolyzers and fuel cells.

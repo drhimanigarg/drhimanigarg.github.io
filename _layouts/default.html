@@ -11,20 +11,40 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   <script>
     (function () {
-      var palettes = [
-        { a: "#14507f", b: "#1e6bb0", link: "#1e6bb0", dark: "#14507f" }, /* deep blue */
-        { a: "#14507f", b: "#17a398", link: "#1e6bb0", dark: "#14507f" }, /* blue-teal */
-        { a: "#8c3b12", b: "#c05621", link: "#b34a17", dark: "#8c3b12" }, /* copper */
-        { a: "#1d4a38", b: "#2e7d5b", link: "#2e7d5b", dark: "#1d4a38" }, /* forest green */
-        { a: "#6b1f2e", b: "#97324a", link: "#97324a", dark: "#6b1f2e" }, /* burgundy */
-        { a: "#2b3a45", b: "#52646f", link: "#3e5c76", dark: "#2b3a45" }  /* graphite */
-      ];
-      var p = palettes[Math.floor(Math.random() * palettes.length)];
-      var r = document.documentElement.style;
-      r.setProperty("--accent-a", p.a);
-      r.setProperty("--accent-b", p.b);
-      r.setProperty("--flow-blue", p.link);
-      r.setProperty("--flow-blue-dark", p.dark);
+      var palettes = {
+        blue:     { a: "#14507f", b: "#1e6bb0", link: "#1e6bb0", dark: "#14507f" },
+        teal:     { a: "#14507f", b: "#17a398", link: "#1e6bb0", dark: "#14507f" },
+        copper:   { a: "#8c3b12", b: "#c05621", link: "#b34a17", dark: "#8c3b12" },
+        forest:   { a: "#1d4a38", b: "#2e7d5b", link: "#2e7d5b", dark: "#1d4a38" },
+        burgundy: { a: "#6b1f2e", b: "#97324a", link: "#97324a", dark: "#6b1f2e" },
+        graphite: { a: "#2b3a45", b: "#52646f", link: "#3e5c76", dark: "#2b3a45" }
+      };
+      var keys = Object.keys(palettes);
+      function applyPalette(id, save) {
+        if (!palettes[id]) return;
+        var p = palettes[id];
+        var r = document.documentElement.style;
+        r.setProperty("--accent-a", p.a);
+        r.setProperty("--accent-b", p.b);
+        r.setProperty("--flow-blue", p.link);
+        r.setProperty("--flow-blue-dark", p.dark);
+        window.__currentPalette = id;
+        if (save) {
+          try { localStorage.setItem("site-palette", id); } catch (e) {}
+        }
+        var dots = document.querySelectorAll(".palette-dot");
+        for (var i = 0; i < dots.length; i++) {
+          var active = dots[i].getAttribute("data-palette") === id;
+          dots[i].classList.toggle("is-active", active);
+          dots[i].setAttribute("aria-pressed", active ? "true" : "false");
+        }
+      }
+      var saved = null;
+      try { saved = localStorage.getItem("site-palette"); } catch (e) {}
+      var initial = (saved && palettes[saved]) ? saved : keys[Math.floor(Math.random() * keys.length)];
+      window.__palettes = palettes;
+      window.__applyPalette = applyPalette;
+      applyPalette(initial, false);
     })();
   </script>
 </head>
@@ -33,15 +53,16 @@
     <div class="wrap header-inner">
       <a class="site-name" href="{{ '/' | relative_url }}">Himani Garg</a>
       <nav class="site-nav" aria-label="Main">
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/research/' | relative_url }}">Research</a>
-        <a href="{{ '/funding/' | relative_url }}">Funding</a>
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/talks/' | relative_url }}">Talks</a>
-        <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
-        <a href="{{ '/fossee/' | relative_url }}">FOSSEE</a>
-        <a href="{{ '/news/' | relative_url }}">News</a>
-        <a href="{{ '/cv/' | relative_url }}">CV</a>
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' or page.url == '/index.html' %} class="active" aria-current="page"{% endif %}>Home</a>
+        <a href="{{ '/research/' | relative_url }}"{% if page.url contains '/research/' %} class="active" aria-current="page"{% endif %}>Research</a>
+        <a href="{{ '/group/' | relative_url }}"{% if page.url contains '/group/' %} class="active" aria-current="page"{% endif %}>Group</a>
+        <a href="{{ '/funding/' | relative_url }}"{% if page.url contains '/funding/' %} class="active" aria-current="page"{% endif %}>Funding</a>
+        <a href="{{ '/publications/' | relative_url }}"{% if page.url contains '/publications/' %} class="active" aria-current="page"{% endif %}>Publications</a>
+        <a href="{{ '/talks/' | relative_url }}"{% if page.url contains '/talks/' %} class="active" aria-current="page"{% endif %}>Talks</a>
+        <a href="{{ '/teaching/' | relative_url }}"{% if page.url contains '/teaching/' %} class="active" aria-current="page"{% endif %}>Teaching</a>
+        <a href="{{ '/fossee/' | relative_url }}"{% if page.url contains '/fossee/' %} class="active" aria-current="page"{% endif %}>FOSSEE</a>
+        <a href="{{ '/news/' | relative_url }}"{% if page.url contains '/news/' or page.layout == 'post' %} class="active" aria-current="page"{% endif %}>News</a>
+        <a href="{{ '/cv/' | relative_url }}"{% if page.url contains '/cv/' %} class="active" aria-current="page"{% endif %}>CV</a>
       </nav>
     </div>
     <div class="turbo-bar" role="presentation"></div>
@@ -60,8 +81,75 @@
         <a href="https://orcid.org/0000-0002-5223-0567">ORCID</a> ·
         <a href="https://scholar.google.com/citations?user=J3hkS44AAAAJ">Google Scholar</a>
       </p>
-      <p class="colophon">Built with Jekyll · Hosted on GitHub Pages</p>
+      <div class="footer-bottom">
+        <p class="colophon">Built with Jekyll · Hosted on GitHub Pages</p>
+        <div class="palette-picker" role="group" aria-label="Color palette">
+          <span class="palette-label">Palette</span>
+          <button type="button" class="palette-dot" data-palette="blue" aria-label="Deep blue palette" style="background:linear-gradient(135deg,#14507f,#1e6bb0)"></button>
+          <button type="button" class="palette-dot" data-palette="teal" aria-label="Blue-teal palette" style="background:linear-gradient(135deg,#14507f,#17a398)"></button>
+          <button type="button" class="palette-dot" data-palette="copper" aria-label="Copper palette" style="background:linear-gradient(135deg,#8c3b12,#c05621)"></button>
+          <button type="button" class="palette-dot" data-palette="forest" aria-label="Forest green palette" style="background:linear-gradient(135deg,#1d4a38,#2e7d5b)"></button>
+          <button type="button" class="palette-dot" data-palette="burgundy" aria-label="Burgundy palette" style="background:linear-gradient(135deg,#6b1f2e,#97324a)"></button>
+          <button type="button" class="palette-dot" data-palette="graphite" aria-label="Graphite palette" style="background:linear-gradient(135deg,#2b3a45,#52646f)"></button>
+        </div>
+      </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      if (window.__applyPalette && window.__currentPalette) {
+        window.__applyPalette(window.__currentPalette, false);
+      }
+      var dots = document.querySelectorAll(".palette-dot");
+      for (var i = 0; i < dots.length; i++) {
+        dots[i].addEventListener("click", function () {
+          if (window.__applyPalette) {
+            window.__applyPalette(this.getAttribute("data-palette"), true);
+          }
+        });
+      }
+
+      var reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reducedMotion && "IntersectionObserver" in window) {
+        var lazyVideos = document.querySelectorAll("video[data-autoplay]");
+        if (lazyVideos.length) {
+          var obs = new IntersectionObserver(function (entries) {
+            for (var j = 0; j < entries.length; j++) {
+              var v = entries[j].target;
+              if (entries[j].isIntersecting) {
+                var p = v.play();
+                if (p && p.catch) p.catch(function () {});
+              } else {
+                v.pause();
+              }
+            }
+          }, { threshold: 0.25 });
+          for (var k = 0; k < lazyVideos.length; k++) obs.observe(lazyVideos[k]);
+        }
+      }
+
+      if (!reducedMotion) {
+        var cards = document.querySelectorAll(".research-card");
+        for (var m = 0; m < cards.length; m++) {
+          (function (card) {
+            var vid = card.querySelector("video[data-hover-play]");
+            if (!vid) return;
+            function start() {
+              if (vid.preload === "none") vid.preload = "auto";
+              var p = vid.play();
+              if (p && p.catch) p.catch(function () {});
+            }
+            function stop() {
+              vid.pause();
+            }
+            card.addEventListener("mouseenter", start);
+            card.addEventListener("mouseleave", stop);
+            card.addEventListener("focusin", start);
+            card.addEventListener("focusout", stop);
+          })(cards[m]);
+        }
+      }
+    })();
+  </script>
 </body>
 </html>

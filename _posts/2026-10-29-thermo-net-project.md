@@ -2,6 +2,8 @@
 layout: post
 title: "THERMO-NET is getting underway: heat-transfer modelling for net-zero industry"
 location: "Lund, Sweden"
+image: /assets/img/thermo-net-team.jpg
+image_alt: "The THERMO-NET project team"
 ---
 
 I'm excited to share that **THERMO-NET** is getting underway. I'm grateful to the [Swedish Energy Agency](https://www.linkedin.com/company/energimyndigheten/) for supporting the project through the [Net Zero Industry – Impact Innovation](https://www.linkedin.com/company/net-zero-industry/) 2026 call, and to our partners for bringing their expertise to this collaboration: [Nils Tångefjord Basse](https://www.linkedin.com/in/ntbasse/) ([RISE Research Institutes of Sweden](https://www.linkedin.com/company/rise-research-institutes-of-sweden/)), [Karl-Johan Nogenmyr](https://www.linkedin.com/in/karl-johan-nogenmyr-22b080182/) ([Siemens Energy](https://www.linkedin.com/company/siemens-energy/)), [Darius Gohari](https://www.linkedin.com/in/darius-gohari-8478653/) ([TRATON GROUP](https://www.linkedin.com/company/tratongroup/)) and [Yigit Akkus](https://www.linkedin.com/in/yigit-akkus-27740b102/) ([Ericsson](https://www.linkedin.com/company/ericsson/)).

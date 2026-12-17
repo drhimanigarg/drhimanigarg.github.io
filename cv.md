@@ -41,6 +41,7 @@ Department of Energy Sciences, Lund University, Sweden
 
 - Organizer, 3rd SweSIFH Seminar, LTH, June 2026
 - Board Member, Swedish Society for Industrial Fluid Mechanics and Heat Transfer (SweSIFH), 2025–present
+- Editorial Board Member, Applied Thermal Engineering, 2026–present
 - Editorial Board Member, International Journal of Fluid Engineering (AIP Publishing), 2025–present
 - Faculty partner, FOSSEE project, IIT Bombay / Ministry of Education, Government of India, 2025–present
 - Active reviewer for 15+ SCI journals including Physical Review Letters, Physics of Fluids, International Journal of Heat and Mass Transfer, and Energy.

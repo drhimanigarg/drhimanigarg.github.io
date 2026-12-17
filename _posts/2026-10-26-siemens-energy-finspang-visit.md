@@ -2,6 +2,8 @@
 layout: post
 title: "What can surface roughness tell us about heat transfer? A day at Siemens Energy in Finspång"
 location: "Finspång, Sweden"
+image: /assets/img/siemens-finspang-team.jpg
+image_alt: "With the Siemens Energy team at the fluid dynamics lab in Finspång"
 ---
 
 What can surface roughness tell us about heat transfer? We spent a full day exploring that question with [Mats Kinell](https://www.linkedin.com/in/mats-kinell-3111b698/), [Catarina Vieira](https://www.linkedin.com/in/catarina-vieira-478600253/), [Shruti Aaher](https://www.linkedin.com/in/shrutiaaher/) and his team at [Siemens Energy](https://www.linkedin.com/company/siemens-energy/)'s fluid dynamics lab in Finspång.

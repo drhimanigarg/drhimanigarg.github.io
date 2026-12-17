@@ -8,18 +8,19 @@ layout: default
     <p>
       I study how turbulence moves heat — and how we can make it do so better.
       My group uses high-fidelity simulation, in particular Large Eddy Simulation (LES)
-      and Direct Numerical Simulation, to understand turbulent heat transfer over rough
-      and additively manufactured surfaces, internal cooling of gas turbine blades,
-      viscoelastic and elastic turbulence in microchannels, and two-phase flows in
-      hydrogen technologies such as PEM fuel cells and electrolyzers.
+      and Direct Numerical Simulation (DNS), to understand turbulent heat transfer over rough
+      and additively manufactured surfaces, internal cooling and conjugate heat transfer in gas
+      turbine combustors and blades, viscoelastic and elastic turbulence in microchannels, and
+      two-phase flows in hydrogen technologies such as PEM fuel cells and electrolyzers.
     </p>
     <p>
       I hold a PhD in Fluid Mechanics from Université de Lille (2019) and have held
       research positions at Université Grenoble Alpes, the Okinawa Institute of Science
       and Technology, and Lund University. My work is supported by grants from the
-      Hains Foundation, the Crafoord Foundation, and Kempestiftelserna, and I am a
-      co-applicant of the Vinnova AdTherM competence centre on advanced computing for
-      sustainable thermal management in industry.
+      Swedish Energy Agency (<strong>THERMO-NET</strong>), the Royal Physiographic Society
+      of Lund (<strong>BRIDGE</strong>), the Hains Foundation, the Crafoord Foundation, and
+      Kempestiftelserna, and I am a co-applicant of the Vinnova
+      <a href="https://adtherm.se/">AdTherM</a> competence centre.
     </p>
     <p>
       <a href="mailto:himani.garg@energy.lth.se">himani.garg@energy.lth.se</a> ·
@@ -31,21 +32,119 @@ layout: default
   <img class="portrait" src="{{ '/assets/img/himani.png' | relative_url }}" alt="Portrait of Himani Garg">
 </div>
 
+<div class="metrics-strip" aria-label="Research overview">
+  <a class="metric-card" href="{{ '/publications/' | relative_url }}">
+    <p class="metric-num">30+</p>
+    <p class="metric-label">Peer-reviewed journal &amp; conference papers</p>
+  </a>
+  <a class="metric-card" href="{{ '/funding/' | relative_url }}">
+    <p class="metric-num">16 MSEK</p>
+    <p class="metric-label">PI research grants awarded, 2025–2026</p>
+  </a>
+  <a class="metric-card" href="{{ '/funding/' | relative_url }}">
+    <p class="metric-num">6</p>
+    <p class="metric-label">Funding agencies &amp; foundations</p>
+  </a>
+  <a class="metric-card" href="{{ '/group/' | relative_url }}">
+    <p class="metric-num">6</p>
+    <p class="metric-label">Postdocs &amp; PhD students mentored</p>
+  </a>
+</div>
+
+<p class="eyebrow">Research highlights</p>
+<div class="research-grid">
+  <a class="research-card" href="{{ '/research/#turbulent-heat-transfer-over-rough-and-additively-manufactured-surfaces' | relative_url }}">
+    <div class="research-media">
+      <video muted loop playsinline preload="none" data-hover-play poster="{{ '/assets/img/poster-roughness.jpg' | relative_url }}" src="{{ '/assets/img/roughness-temperature-les.mp4' | relative_url }}"></video>
+    </div>
+    <div class="research-card-body">
+      <h2 class="research-card-title">Rough &amp; additively manufactured surfaces</h2>
+      <p class="research-card-desc">LES &amp; DNS of how roughness height, steepness, and topography govern drag and Nusselt number.</p>
+      <p class="research-card-cta">Explore theme &rarr;</p>
+    </div>
+  </a>
+
+  <a class="research-card" href="{{ '/research/#internal-cooling-of-gas-turbine-blades' | relative_url }}">
+    <div class="research-media">
+      <video muted loop playsinline preload="none" data-hover-play poster="{{ '/assets/img/poster-matrix.jpg' | relative_url }}" src="{{ '/assets/img/matrix-lambda2-les.mp4' | relative_url }}"></video>
+    </div>
+    <div class="research-card-body">
+      <h2 class="research-card-title">Gas turbine blade internal cooling</h2>
+      <p class="research-card-desc">Vortical structures, heat transfer, and pressure drop in lattice-structured matrix cooling channels.</p>
+      <p class="research-card-cta">Explore theme &rarr;</p>
+    </div>
+  </a>
+
+  <a class="research-card" href="{{ '/research/#elastic-turbulence-and-viscoelastic-flows' | relative_url }}">
+    <div class="research-media">
+      <video muted loop playsinline preload="none" data-hover-play poster="{{ '/assets/img/poster-elastic.jpg' | relative_url }}" src="{{ '/assets/img/elastic-particles-dns.mp4' | relative_url }}"></video>
+    </div>
+    <div class="research-card-body">
+      <h2 class="research-card-title">Elastic turbulence &amp; viscoelastic flows</h2>
+      <p class="research-card-desc">Polymer-driven chaos, particle clustering, and heat transfer enhancement in curved microchannels.</p>
+      <p class="research-card-cta">Explore theme &rarr;</p>
+    </div>
+  </a>
+
+  <a class="research-card" href="{{ '/research/#hydrogen-technologies-and-multiphase-flow' | relative_url }}">
+    <div class="research-media">
+      <video muted loop playsinline preload="none" data-hover-play poster="{{ '/assets/img/poster-pemfc.jpg' | relative_url }}" src="{{ '/assets/img/pemfc-water-generation.mp4' | relative_url }}"></video>
+    </div>
+    <div class="research-card-body">
+      <h2 class="research-card-title">Hydrogen technologies &amp; multiphase flow</h2>
+      <p class="research-card-desc">Pore-scale VOF simulations of liquid water in PEM fuel cell gas diffusion layers and electrolyzers.</p>
+      <p class="research-card-cta">Explore theme &rarr;</p>
+    </div>
+  </a>
+
+  <a class="research-card research-card--wide" href="{{ '/research/#conjugate-heat-transfer-and-combustor-liner-cooling' | relative_url }}">
+    <div class="research-media">
+      <video muted loop playsinline preload="none" data-hover-play poster="{{ '/assets/img/poster-cht.jpg' | relative_url }}" src="{{ '/assets/img/cht-combustor-les.mp4' | relative_url }}"></video>
+    </div>
+    <div class="research-card-body">
+      <h2 class="research-card-title">Conjugate heat transfer &amp; combustor liner cooling</h2>
+      <p class="research-card-desc">Coupled solid-fluid LES revealing how wall thermal modelling controls shear-layer instability, flame wrinkling, and combustion efficiency.</p>
+      <p class="research-card-cta">Explore theme &rarr;</p>
+    </div>
+  </a>
+</div>
+
 <p class="eyebrow">Latest news</p>
 <ul class="news-list">
   {% for post in site.posts limit: 3 %}
-  <li>
-    <span class="news-date">{{ post.date | date: "%-d %b %Y" }}</span>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <p>{{ post.excerpt | strip_html | truncate: 140 }}</p>
+  <li{% if post.image %} class="has-thumb"{% endif %}>
+    {% if post.image %}
+    <a href="{{ post.url | relative_url }}"><img class="news-thumb" src="{{ post.image | relative_url }}" alt="{{ post.image_alt | default: post.title }}" loading="lazy"></a>
+    {% endif %}
+    <div>
+      <span class="news-date">{{ post.date | date: "%-d %b %Y" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <p>{{ post.excerpt | strip_html | truncate: 140 }}</p>
+    </div>
   </li>
   {% endfor %}
 </ul>
 <p><a href="{{ '/news/' | relative_url }}">All news &rarr;</a></p>
 
-<p class="eyebrow">Quick links</p>
-<ul>
-  <li><a href="{{ '/research/' | relative_url }}">Research themes</a> — what my group works on and why it matters.</li>
-  <li><a href="{{ '/publications/' | relative_url }}">Selected publications</a> — journal articles with links to each paper.</li>
-  <li><a href="{{ '/teaching/' | relative_url }}">Teaching &amp; supervision</a> — courses at LTH and thesis opportunities.</li>
-</ul>
+<p class="eyebrow">Collaborators &amp; partners</p>
+<div class="partner-strip">
+  <span class="partner-pill">Siemens Energy AB</span>
+  <span class="partner-pill">RISE</span>
+  <span class="partner-pill">KTH Royal Institute of Technology</span>
+  <span class="partner-pill">Karlsruhe Institute of Technology</span>
+  <span class="partner-pill">Osaka Metropolitan University</span>
+  <span class="partner-pill">Atlantic Technological University</span>
+  <span class="partner-pill">TRATON Group</span>
+  <span class="partner-pill">Ericsson</span>
+  <span class="partner-pill">IIT Bombay · FOSSEE</span>
+</div>
+
+<div class="callout-box">
+  <h3>Interested in working with us?</h3>
+  <p>
+    I welcome motivated M.Sc. and Bachelor thesis students, prospective PhD/postdoc collaborators,
+    and OpenFOAM interns via FOSSEE. Explore <a href="{{ '/group/' | relative_url }}">our research group</a>,
+    <a href="{{ '/fossee/' | relative_url }}">FOSSEE internships</a>, or email
+    <a href="mailto:himani.garg@energy.lth.se">himani.garg@energy.lth.se</a>.
+  </p>
+</div>

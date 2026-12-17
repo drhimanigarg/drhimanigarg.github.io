@@ -2,6 +2,8 @@
 layout: post
 title: "AdTherM at ASME Turbo Expo 2026 in Milan"
 location: "Milan, Italy"
+image: /assets/img/turboexpo2026-group.jpg
+image_alt: "The AdTherM team at ASME Turbo Expo 2026 in Milan"
 ---
 
 The AdTherM research group and I had the pleasure of participating in ASME Turbo Expo 2026 in Milan between 15 and 19 June.
