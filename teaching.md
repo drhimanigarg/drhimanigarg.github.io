@@ -21,10 +21,10 @@ permalink: /teaching/
 I supervise postdoctoral researchers and PhD students in the Department of Energy Sciences (currently 1 postdoctoral researcher and 3 ongoing PhD students, with 2 completed PhDs).
 
 <div class="callout-box">
-  <h3>Meet the research group</h3>
+  <h3>People &amp; supervision</h3>
   <p>
-    Full profiles of current and past postdoctoral researchers and PhD students, industrial and academic collaborators,
-    and thesis/research opportunities are on the <a href="{{ '/group/' | relative_url }}">Group page &rarr;</a>
+    Full profiles of current and past postdoctoral researchers and PhD students I supervise or co-supervise in the division,
+    collaborators, and thesis/research opportunities are on the <a href="{{ '/people/' | relative_url }}">People page &rarr;</a>
   </p>
 </div>
 

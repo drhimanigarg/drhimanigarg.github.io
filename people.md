@@ -1,12 +1,12 @@
 ---
 layout: default
-title: Group
-permalink: /group/
+title: People
+permalink: /people/
 ---
 
-# Research group
+# People
 
-My group at the Department of Energy Sciences, Lund University, investigates turbulent heat transfer, gas turbine cooling, combustor conjugate heat transfer, and two-phase flows in hydrogen energy devices using high-fidelity simulations.
+Postdoctoral researchers and PhD students I supervise or co-supervise within the Department of Energy Sciences, Lund University, along with industrial and academic collaborators.
 
 ## Postdoctoral researcher
 
@@ -91,7 +91,7 @@ My group at the Department of Energy Sciences, Lund University, investigates tur
   <span class="partner-pill">IIT Bombay · FOSSEE (India)</span>
 </div>
 
-## Join the group
+## Work with us
 
 <div class="callout-box">
   <h3>Opportunities for students &amp; researchers</h3>
