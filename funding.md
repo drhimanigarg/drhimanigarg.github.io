@@ -41,6 +41,7 @@ My research is made possible by the foundations, agencies and industrial partner
     <p class="grant-role">Principal investigator · 2026</p>
     <p class="grant-title">Marine Biofouling: How Barnacle Roughness Increases Drag and Greenhouse-Gas Emissions (BRIDGE)</p>
     <p class="grant-funder">Royal Physiographic Society of Lund, Grant for associate senior lecturers (BUL)</p>
+    <p class="grant-note"><a href="{{ '/news/2026/bridge-physiographic-society-grant/' | relative_url }}">Read about the award ceremony</a></p>
   </div>
 </div>
 
