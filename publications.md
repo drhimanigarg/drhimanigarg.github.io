@@ -11,7 +11,7 @@ Selected peer-reviewed journal and conference articles. The full and always up-t
 ## 2026
 
 <ul class="pub-list">
-  <li>H. Garg, M. Kadivar, <em>Influence of roughness steepness on momentum and heat transfer in turbulent pipe flow across low-to-moderate Prandtl numbers</em>. <span class="venue">International Journal of Heat and Fluid Flow 122 (110820).</span></li>
+  <li>H. Garg, M. Kadivar, <em>Influence of roughness steepness on momentum and heat transfer in turbulent pipe flow across low-to-moderate Prandtl numbers</em>. <span class="venue">International Journal of Heat and Fluid Flow 122 (110820).</span> <a class="doi" href="https://doi.org/10.1016/j.ijheatfluidflow.2026.110820">doi:10.1016/j.ijheatfluidflow.2026.110820</a></li>
   <li>Y. Kuwata, H. Garg, <em>DNS study on the effect of thermal boundary conditions in turbulent rough-wall channel flows</em>. <span class="venue">Journal of Fluid Mechanics, accepted.</span></li>
   <li>H. Garg, R. Seppey, M. Mihaescu, C. Fureby, <em>Turbulent Heat Transfer in Lattice-Structured Matrix Cooling Channels</em>. <span class="venue">Journal of Turbomachinery 148 (12), 121005.</span> <a class="doi" href="https://doi.org/10.1115/1.4072655">doi:10.1115/1.4072655</a></li>
   <li>H. Garg, <em>Numerical Investigation of Turbulent Heat Transfer Over Rough Surfaces at Medium–High Prandtl Numbers</em>. <span class="venue">Journal of Turbomachinery 148 (10), 101005.</span> <a class="doi" href="https://doi.org/10.1115/1.4072500">doi:10.1115/1.4072500</a></li>

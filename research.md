@@ -20,7 +20,7 @@ Additive manufacturing (3D printing) makes it possible to build heat-exchanging 
 
 **Our publications on this topic:**
 
-- H. Garg, M. Kadivar, <em>Influence of roughness steepness on momentum and heat transfer in turbulent pipe flow across low-to-moderate Prandtl numbers</em>, Int. J. Heat Fluid Flow 122 (110820), 2026.
+- H. Garg, M. Kadivar, <em>Influence of roughness steepness on momentum and heat transfer in turbulent pipe flow across low-to-moderate Prandtl numbers</em>, Int. J. Heat Fluid Flow 122 (110820), 2026. <a href="https://doi.org/10.1016/j.ijheatfluidflow.2026.110820">Read the paper</a>
 - Y. Kuwata, H. Garg, <em>DNS study on the effect of thermal boundary conditions in turbulent rough-wall channel flows</em>, J. Fluid Mech., accepted, 2026.
 - H. Garg, <em>Numerical investigation of turbulent heat transfer over rough surfaces at medium–high Prandtl numbers</em>, J. Turbomachinery 148 (10), 101005, 2026. <a href="https://doi.org/10.1115/1.4072500">Read the paper</a>
 - H. Garg, K.-J. Nogenmyr, A. Stroh, <em>Influence of surface roughness topography on heat transfer in turbulent flows</em>, 14th International Symposium on Turbulence and Shear Flow Phenomena (TSFP14), 2026.
