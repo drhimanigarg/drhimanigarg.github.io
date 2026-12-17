@@ -20,7 +20,13 @@ Additive manufacturing (3D printing) makes it possible to build heat-exchanging 
 
 **Our publications on this topic:**
 
-- H. Garg, M. Kadivar, <em>LES investigations of heat transfer in a tube with irregular roughness at moderate Prandtl numbers</em>, Int. Commun. Heat Mass Transf. 169, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0735193325013570">Read the paper</a>
+- H. Garg, M. Kadivar, <em>Influence of roughness steepness on momentum and heat transfer in turbulent pipe flow across low-to-moderate Prandtl numbers</em>, Int. J. Heat Fluid Flow 122 (110820), 2026.
+- Y. Kuwata, H. Garg, <em>DNS study on the effect of thermal boundary conditions in turbulent rough-wall channel flows</em>, J. Fluid Mech., accepted, 2026.
+- H. Garg, <em>Numerical investigation of turbulent heat transfer over rough surfaces at medium–high Prandtl numbers</em>, J. Turbomachinery 148 (10), 101005, 2026. <a href="https://doi.org/10.1115/1.4072500">Read the paper</a>
+- H. Garg, K.-J. Nogenmyr, A. Stroh, <em>Influence of surface roughness topography on heat transfer in turbulent flows</em>, 14th International Symposium on Turbulence and Shear Flow Phenomena (TSFP14), 2026.
+- H. Garg, M. Kadivar, <em>LES investigations of heat transfer in a tube with irregular roughness at moderate Prandtl numbers</em>, Int. Commun. Heat Mass Transf. 169 (109931), 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0735193325013570">Read the paper</a>
+- H. Garg, C. Fureby, <em>Large-eddy simulations of separated flow and heat transfer in a rib-roughened channel</em>, Int. J. Thermofluids 29 (101332), 2025. <a href="https://doi.org/10.1016/j.ijft.2025.101332">Read the paper</a>
+- H. Garg, L. Wang, M. Andersson, C. Fureby, <em>Large eddy simulations of fully-developed turbulent pipe flows at moderate-to-high Reynolds numbers</em>, Phys. Fluids 36 (4), 2024. <a href="https://doi.org/10.1063/5.0201967">Read the paper</a>
 - M. Kadivar, H. Garg, <em>Turbulent heat transfer over roughness: a comprehensive review of theories and turbulent flow structure</em>, Int. J. Thermofluids 26, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S2666202724004075">Read the paper</a>
 - H. Garg, G. Sahut, E. Tuneskog, K. Nogenmyr, C. Fureby, <em>Large Eddy Simulations of flow over additively manufactured surfaces: impact of roughness and skewness on turbulent heat transfer</em>, Phys. Fluids 36 (8), 2024. <a href="https://pubs.aip.org/aip/pof/article/36/8/085143/3307738">Read the paper</a>
 - H. Garg, L. Wang, C. Fureby, <em>Heat transfer enhancement with additively manufactured rough surfaces: insights from LES</em>, Phys. Fluids 36 (2), 2024. <a href="https://pubs.aip.org/aip/pof/article/36/2/025109/3261818">Read the paper</a>
@@ -46,8 +52,8 @@ The work has now also entered the laboratory: our experimental campaign has star
 
 **Our publications on this topic:**
 
-- H. Garg, R. Seppey, M. Mihaescu, C. Fureby, <em>Turbulent Heat Transfer in Lattice-Structured Matrix Cooling Channels</em>, GT2026-177503, ASME Turbo Expo 2026, accepted in the Journal of Turbomachinery (ASME).
-- R. Seppey, H. Garg, M. Mihaescu, <em>Numerical Investigation of Heat Transfer Rates and Pressure Drop in a Matrix Channel for Turbine Blade Internal Cooling</em>, GT2026-176392, ASME Turbo Expo 2026.
+- H. Garg, R. Seppey, M. Mihaescu, C. Fureby, <em>Turbulent Heat Transfer in Lattice-Structured Matrix Cooling Channels</em>, J. Turbomachinery 148 (12), 121005, 2026. <a href="https://doi.org/10.1115/1.4072655">Read the paper</a>
+- R. Seppey, H. Garg, M. Mihaescu, <em>Numerical Investigation of Heat Transfer Rates and Pressure Drop in a Matrix Channel for Turbine Blade Internal Cooling</em>, GT2026-176392 (V005T15A010), Proceedings of ASME Turbo Expo 2026. <a href="https://doi.org/10.1115/GT2026-176392">Read the paper</a>
 - E. Naversten, F. Maletzke, N. Rignell, H. Garg, <em>Steady-state RANS investigation of turbulent heat transfer in matrix cooling channels for gas turbine blades</em>, Case Studies in Thermal Engineering 82, 2026. <a href="https://www.sciencedirect.com/science/article/pii/S2214157X2600465X">Read the paper</a>
 
 *A lot more is coming on this topic — stay tuned!*
@@ -106,18 +112,36 @@ Water management inside proton exchange membrane (PEM) fuel cells and bubble dyn
 
 **Our publications on this topic:**
 
-- D. Yang, H. Garg, M. Andersson, <em>A framework for stochastic reconstruction of gas diffusion layers with enhanced fiber morphology modulation and additive incorporation</em>, Mater. Today Commun. 53, 2026. <a href="https://www.sciencedirect.com/science/article/pii/S2352492826006926">Read the paper</a>
-- D. Yang, M. Andersson, H. Garg, <em>Pore-scale numerical investigation of water-gas flow and heat transport in gas diffusion layers with varying fiber/additive content and hydrophobicity</em>, Int. J. Heat Mass Transf., 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0017931025011949">Read the paper</a>
-- D. Yang, M. Andersson, H. Garg, <em>Effect of fiber curvature on gas diffusion layer two-phase dynamics of a proton exchange membrane fuel cell</em>, Int. J. Hydrogen Energy 85, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0360319924036966">Read the paper</a>
-- D. Yang, P. Fortin, H. Garg, M. Andersson, <em>The influence of bipolar plate hydrophobicity on performance and durability of a proton exchange membrane fuel cell</em>, Int. J. Hydrogen Energy 95, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0360319924034700">Read the paper</a>
+- C. Antetomaso, S. S. Merola, M. Andersson, H. Garg, <em>Implementation of a force-balance-based dynamic contact angle model for multiple droplets in OpenFOAM</em>, Computers &amp; Fluids, submitted (SSRN preprint), 2026. <a href="https://doi.org/10.2139/ssrn.6920586">Read the preprint</a>
+- D. Yang, H. Garg, M. Andersson, <em>A framework for stochastic reconstruction of gas diffusion layers with enhanced fiber morphology modulation and additive incorporation</em>, Mater. Today Commun. 53 (115303), 2026. <a href="https://www.sciencedirect.com/science/article/pii/S2352492826006926">Read the paper</a>
+- D. Yang, M. Andersson, H. Garg, <em>Pore-scale numerical investigation of water-gas flow and heat transport in gas diffusion layers with varying fiber/additive content and hydrophobicity</em>, Int. J. Heat Mass Transf. 225, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0017931025011949">Read the paper</a>
+- C. Rissler, H. Garg, M. Andersson, <em>Numerical modeling of two-phase flows in electrolyzer channels: towards optimized thermal and flow management</em>, MODVAL 2025.
+- D. Yang, H. Garg, M. Andersson, <em>Water management in PEMFCs: volume of fluid modeling of two-phase flow in gas diffusion layers and the gas channels</em>, MODVAL 2025.
+- D. Yang, P. Fortin, H. Garg, M. Andersson, <em>The influence of bipolar plate wettability on performance and durability of a proton exchange membrane fuel cell</em>, Int. J. Hydrogen Energy 95, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0360319924034700">Read the paper</a>
+- D. Yang, M. Andersson, H. Garg, <em>Effect of fiber curvature on gas diffusion layer two-phase dynamics of proton exchange membrane fuel cells</em>, Int. J. Hydrogen Energy 85, 2024. <a href="https://www.sciencedirect.com/science/article/pii/S0360319924036966">Read the paper</a>
 - D. Yang, S. Beale, H. Garg, M. Andersson, <em>Two-phase fluid dynamics in proton exchange membrane fuel cells: counter-flow liquid inlets and gas outlets at the electrolyte-cathode interface</em>, J. Electrochem. Soc. 171 (10), 2024. <a href="https://iopscience.iop.org/article/10.1149/1945-7111/ad7d3d">Read the paper</a>
 - D. Yang, H. Garg, M. Andersson, <em>Numerical investigation on two-phase flow pressure drop in cathode channels of proton exchange membrane fuel cells</em>, ECS Trans. 114 (5), 2024. <a href="https://iopscience.iop.org/article/10.1149/11405.0577ecst">Read the paper</a>
 - D. Yang, H. Garg, M. Andersson, <em>Numerical simulation of two-phase flow in gas diffusion layer and gas channel of proton exchange membrane fuel cells</em>, Int. J. Hydrogen Energy 48 (41), 2023. <a href="https://www.sciencedirect.com/science/article/pii/S0360319923000162">Read the paper</a>
 - D. Yang, H. Garg, S. B. Beale, M. Andersson, <em>Numerical reconstruction of proton exchange membrane fuel cell gas diffusion layer</em>, ECS Trans. 112, 2023. <a href="https://iopscience.iop.org/article/10.1149/11204.0049ecst">Read the paper</a>
 
+## Conjugate heat transfer and combustor liner cooling
+
+Accurate prediction of flame–wall interactions and wall heat losses is critical for designing low-emission, durable gas turbine combustors, yet most combustor simulations still rely on simplified adiabatic or fixed-temperature wall assumptions. Using Large Eddy Simulation (LES) coupled with full three-dimensional Conjugate Heat Transfer (CHT) in OpenFOAM, we simultaneously resolve the unsteady reacting flow in the fluid and heat conduction within the solid walls to capture realistic wall temperature distributions and thermal feedback to the flame.
+
+In a canonical rearward-facing step premixed propane–air combustor, we compared adiabatic, fixed-temperature, one-dimensional quasi-steady CHT (1D-CHT), and full 3D-CHT wall thermal models against experimental measurements. The results show that wall thermal treatment directly controls flame dynamics and global combustor performance: cooler, thermally coupled walls lower the temperature of recirculated hot products, suppress thermal thickening of the shear layer, enhance Kelvin–Helmholtz roll-up and flame wrinkling, and increase flame surface area by up to 47% and combustion efficiency by 32% compared with the adiabatic baseline. This work is carried out within the <a href="https://adtherm.se/">AdTherM competence centre</a> in collaboration with Siemens Energy AB, and forms part of the PhD project of <a href="https://portal.research.lu.se/en/persons/mattias-ly/">Mattias Ly</a> (co-supervised with Prof. Christer Fureby and Thommie Nilsson).
+
+<video autoplay muted loop playsinline controls src="/assets/img/cht-combustor-les.mp4"></video>
+*Large Eddy Simulation with full 3D conjugate heat transfer in the rearward-facing step combustor: solid wall temperature distribution coupled with the unsteady premixed flame (CH₂O isosurface).*
+
+**Our publications on this topic:**
+
+- M. Ly, T. Nilsson, H. Garg, D. Lörstad, C. Fureby, <em>Large Eddy Simulation of Conjugate Heat Transfer and Premixed Flame Dynamics in a Rearward-Facing Step Combustor</em>, GT2026-175582, Proceedings of ASME Turbo Expo 2026, Milan, Italy. <a href="https://doi.org/10.1115/GT2026-175582">Read the paper</a>
+
+*More work on conjugate heat transfer and combustor liner cooling is ongoing — stay tuned for upcoming results!*
+
 ## Applied thermal engineering
 
-Beyond fundamental studies, we apply CFD to practical energy systems: solar dryers for food preservation, cooling strategies for industrial processes (Crafoord and Kempe foundation projects), cavitation in hydraulic machines, and premixed flame dynamics with conjugate heat transfer in combustors.
+Beyond fundamental studies, we apply CFD to practical energy systems: solar dryers for food preservation, cooling strategies for industrial processes (Crafoord and Kempe foundation projects), and cavitation in hydraulic machines.
 
 ---
 

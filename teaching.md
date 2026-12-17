@@ -54,7 +54,7 @@ permalink: /teaching/
   <div>
     <p class="person-name"><a href="https://portal.research.lu.se/en/persons/mattias-ly/">Mattias Ly</a></p>
     <p class="person-thesis"><em>Numerical Investigation of Combustor Liner Cooling Using High-Fidelity Simulations</em></p>
-    <p class="person-meta">PhD studies 2024–2028 (expected). Principal supervisor: Prof. Christer Fureby. Co-supervisors: Thommie Nilsson and Himani Garg.</p>
+    <p class="person-meta">PhD studies 2024–2028 (expected). Principal supervisor: Prof. Christer Fureby. Co-supervisors: Thommie Nilsson and Himani Garg. See our <a href="{{ '/research/#conjugate-heat-transfer-and-combustor-liner-cooling' | relative_url }}">conjugate heat transfer research</a> and <a href="https://doi.org/10.1115/GT2026-175582">ASME Turbo Expo 2026 paper</a>.</p>
   </div>
 </div>
 
